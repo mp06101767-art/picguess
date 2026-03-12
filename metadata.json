@@ -1,0 +1,5 @@
+{
+  "name": "PicGuess Multiplayer",
+  "description": "A real-time multiplayer image guessing game where players compete to identify images with speed and accuracy bonuses.",
+  "requestFramePermissions": []
+}
